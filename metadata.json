@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Milles Community",
+  "description": "A high-end, purple-themed community hub for Milles kingdom featuring live chat, role-based management, and latest news updates.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
